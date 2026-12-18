@@ -1,0 +1,43 @@
+sebuah robot memiliki beberapa task yang berjalan bersamaan: membaca sensor, mengontrol motor, dan komunikasi wireless, jelaskan bagaimana system freeRTOS mengatur eksekusi task2 tersebut, serta jelaskan apa yang bisa terjadi jika task priority tidak diatur dengan tepat (misalnya task komunikasi diberi priority lebih tinggi dari task control motor)
+
+buatlah pseudocode untuk melakukan debouncing pada pembacaaan push button di esp32, tanpa menggunakan fungsi delay yang bersifat blocking
+
+jelaskan perbedaan antara metode polling dan interrupt dalam pembacaan sensor pada system embedded, berikan satu contoh kasus nyata di mana masing2 metode lebih cocok digunakan
+
+
+
+sebuah perusahaan pertanian ingin membuat greenhouse otomatis. sensor suhu lm35 dengan output 10m V/ 1 derajat celcius dipasang di dalam ruangan. jika suhu terlalu tinggi maka kipas dinyalakan. pemilik greenhouse juga ingin melihat kondisi seluruh perangkat setiap 1 detik. bangun system menggunakan freeRTOS sehingga setiap fungsi berjalan secara independen tanpa mengganggu fungsi lainnya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+sebuah system menggunakan kamera webcam untuk mendeteksi objek berwarna merah pada live video feed. setiap kali objek merah terdeteksi. 
+
+
+
+
+
+
+
+
+
+
+
+
